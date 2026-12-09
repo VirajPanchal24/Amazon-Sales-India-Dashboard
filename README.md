@@ -108,8 +108,8 @@ The dashboard contains 11 major visualizations:
 ```text
 Amazon-Sales-India-Dashboard/
 │
-├── Amazon Sales India Dashboard.xlsx
-├── dashboard.png
+├── Sales India Amazon Dashboard.xlsx
+├── Screenshot 2026-12-09 121116.png
 └── README.md
 ```
 
